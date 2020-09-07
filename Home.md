@@ -1,1 +1,3 @@
-Welcome to the from_numpy wiki!
+# 여기다가 공부한 걸 적으면 좋았을걸
+
+## 예를들면 수학?
